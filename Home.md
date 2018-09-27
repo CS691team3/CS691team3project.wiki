@@ -1,13 +1,19 @@
-Welcome to the CS691team3project wiki!
+``Welcome to the CS691team3project wiki!
 
 # Project name unKnown
 # Pictures
- ![ameya](https://github.com/CS691team3/CS691team3project/blob/master/pictures/ameya.jpg)
-  Ameya
-  ![Chinmay](https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay.jpg)
-   Chinmay
-   ![Kenneth ](https://github.com/CS691team3/CS691team3project/blob/master/pictures/kenneth%20okereke.jpg)
-   Kenneth 
-   ![Shivam](https://github.com/CS691team3/CS691team3project/blob/master/pictures/shivam.jpeg)
-   Shivam
+<p>
+
+<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/ameya.jpg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/ameya.jpg">
+
+
+<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay.jpg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay.jpg">
+</p>
+
+<p>
+<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/kenneth%20okereke.jpg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/kenneth%20okereke.jpg">
+
+<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/shivam.jpeg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/shivam.jpeg">
+</p>
    
+
