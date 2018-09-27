@@ -20,4 +20,12 @@
 
 * Ameya Kherodkar
 
+* Chinmay Joshi
+
+* Kenneth Okereke
+
+* Shivam
+
+* Ashutosh Misar 
+
 
