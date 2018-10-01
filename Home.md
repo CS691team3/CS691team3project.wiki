@@ -26,7 +26,7 @@ Welcome to the CS691team3project wiki!
 
 * Chinmay Joshi - Android Master
 
-* Kenneth Okereke - Augmented Reality Master
+* Kenneth Okereke - Augmented Reality & IOS/android front end Master 
 
 * Shivam - Android UI - and Picture ninja
 
