@@ -28,7 +28,7 @@ Welcome to the CS691team3project wiki!
 
 * Kenneth Okereke - Augmented Reality & IOS/android front end Master 
 
-* Shivam - Android UI - and Picture ninja
+* Shivam - Android UI & Picture ninja 
 
 * Ashutosh Misar  - Tester ninja
 
