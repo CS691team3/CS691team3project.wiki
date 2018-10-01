@@ -22,14 +22,14 @@ Welcome to the CS691team3project wiki!
 
 ## Teams in Order
 
-* Ameya Kherodkar
+* Ameya Kherodkar - backend Master (image recognition)
 
-* Chinmay Joshi
+* Chinmay Joshi - Android Master
 
-* Kenneth Okereke
+* Kenneth Okereke - Augmented Reality Master
 
-* Shivam
+* Shivam - Android UI - and Picture ninja
 
-* Ashutosh Misar 
+* Ashutosh Misar  - Tester ninja
 
 
