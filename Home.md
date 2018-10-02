@@ -1,6 +1,6 @@
 Welcome to the CS691team3project wiki!
 
-# Project name unKnown
+# Virtual Tour 
 # Pictures
 <p>
 
