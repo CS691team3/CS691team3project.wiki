@@ -37,3 +37,5 @@ Welcome to the CS691team3project wiki!
 * Cross-platform application that navigates users to their destination within the school facility using augmented reality and image recognition.
 
 # Idea Proposel
+
+require 'https://github.com/paceuniversity/CS3892017team1/wiki'
