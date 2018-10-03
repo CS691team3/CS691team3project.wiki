@@ -22,13 +22,13 @@ Welcome to the CS691team3project wiki!
 
 ## Teams in Order
 
-* Ameya Kherodkar - backend Master (image recognition)
+* Ameya Kherodkar - backend Master (image recognition) & Tester
 
-* Chinmay Joshi - Android Master
+* Chinmay Joshi - Android Master & tester
 
-* Kenneth Okereke - Augmented Reality & IOS/android front end Master 
+* Kenneth Okereke - Augmented Reality & IOS/android front end Master & tester
 
-* Shivam - Android UI & Picture ninja 
+* Shivam - Product UI Designer & Picture ninja & tester
 
 * Ashutosh Misar  - Tester ninja
 
@@ -36,6 +36,9 @@ Welcome to the CS691team3project wiki!
 
 * Cross-platform application that navigates users to their destination within the school facility using augmented reality and image recognition.
 
-# Idea Proposel
+# Idea Proposal
 
-require 'https://github.com/paceuniversity/CS3892017team1/wiki'
+<p> <a href = "https://docs.google.com/document/d/1fpu58sRA4_uES4MJsqrSKoiMS9XDsu4i02_By6t8uGA/edit?usp=sharing">
+Idea Proposal</a></p>
+
+  
