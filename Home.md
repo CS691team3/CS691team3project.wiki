@@ -22,11 +22,11 @@ Welcome to the CS691team3project wiki!
 
 ## Teams in Order
 
-* Ameya Kherodkar - backend Master (image recognition) & Tester
+* Ameya Kherodkar - backend Master & Tester
 
 * Chinmay Joshi - Android Master & tester
 
-* Kenneth Okereke - Augmented Reality & IOS/android front end Master & tester
+* Kenneth Okereke - IOS/android front end Master & tester
 
 * Shivam - Product UI Designer & Picture ninja & tester
 
@@ -34,7 +34,7 @@ Welcome to the CS691team3project wiki!
 
 # App Description
 
-* An IOS application that navigates users to their destination within the school facility.
+* A Cross application that navigates users to their destination within the school facility.
 
 # Idea Proposal
 
