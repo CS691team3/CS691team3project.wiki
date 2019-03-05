@@ -1,6 +1,6 @@
-Welcome to the CS691team3project wiki!
+Welcome to the CS692team3project wiki!
 
-# Virtual Tour 
+# Class Navigator
 # Pictures
 <p>
 
