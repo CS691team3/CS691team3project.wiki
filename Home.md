@@ -58,7 +58,7 @@ university
 
 # Deliverables:
 
-* <p><a href="CS691team3project/delivarables/Deliverable 2.pptx" download></p>
+* <a href="CS691team3project/delivarables/Deliverable 2.pptx"<p>Deliverable 2</p> download>
 
 # Idea Proposal
 
