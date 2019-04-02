@@ -37,12 +37,24 @@ Welcome to the CS692team3project wiki!
 *Class navigator is an app which will navigate students ,faculty, visitors to
 their respective destinations in university campus
 
-*It navigates users within the school facility using certain images
+* It navigates users within the school facility using certain images
 
-*It will be the cross platform mobile application
+* It will be the cross platform mobile application
 
-*This app will provide elegant, aesthetically pleasing panoramic tour to our
+* This app will provide elegant, aesthetically pleasing panoramic tour to our
 university
+
+# Sprint 1
+
+* Gathering images & videos for extraction
+
+* UI development for both Android and IOS
+
+# Sprint 2
+
+* Extracting Images from Videos for our Project to train dataset.
+
+* Start Application Development(Initial Phase) for both iOS and Android.
 
 # Idea Proposal
 
