@@ -4,10 +4,10 @@ Welcome to the CS692team3project wiki!
 # Pictures
 <p>
 
-<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/ameya.jpg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/ameya.jpg"> 
+<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay2.jpeg" alt="alt text" width="260" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay2.jpeg"> 
 
 
-<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay2.jpeg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay2.jpeg">
+<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay.jpeg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/chinmay.jpeg">
 </p>
 
 <p>
