@@ -56,6 +56,10 @@ university
 
 * Start Application Development(Initial Phase) for both iOS and Android.
 
+# Deliverables:
+
+* <p><a href="CS691team3project/delivarables/Deliverable 2.pptx" download></p>
+
 # Idea Proposal
 
 <p> <a href = "https://docs.google.com/document/d/1fpu58sRA4_uES4MJsqrSKoiMS9XDsu4i02_By6t8uGA/edit?usp=sharing">
