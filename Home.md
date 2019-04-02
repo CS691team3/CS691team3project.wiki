@@ -34,7 +34,7 @@ Welcome to the CS692team3project wiki!
 
 # App Description
 
-*Class navigator is an app which will navigate students ,faculty, visitors to
+* Class navigator is an app which will navigate students ,faculty, visitors to
 their respective destinations in university campus
 
 * It navigates users within the school facility using certain images
