@@ -44,6 +44,8 @@ their respective destinations in university campus
 * This app will provide elegant, aesthetically pleasing panoramic tour to our
 university
 
+## CS692 Deliverables 
+
 # Sprint 1
 
 * Gathering images & videos for extraction
@@ -78,7 +80,7 @@ university
 
 
 
-# Deliverables from last semester:
+# Deliverables CS691:
 
 * <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 1</a>
 * <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 2</a>
