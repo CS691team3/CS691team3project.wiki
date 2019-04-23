@@ -27,7 +27,7 @@ Welcome to the CS692team3project wiki!
 
 * Shivam - Product UI Designer & Picture ninja & tester
 
-* Ashutosh Misar  - Tester ninja
+
 
 # App Description
 
