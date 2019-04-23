@@ -65,7 +65,7 @@ university
 
 # Idea Proposal
 
-<p> <a href = "https://docs.google.com/document/d/1fpu58sRA4_uES4MJsqrSKoiMS9XDsu4i02_By6t8uGA/edit?usp=sharing">
+<p> <a href = "https://docs.google.com/document/d/1fpu58sRA4_uES4MJsqrSKoiMS9XDsu4i02_By6t8uGA/edit?usp=sharing" target = "_self">
 Idea Proposal</a></p>
 
   
