@@ -50,17 +50,42 @@ university
 
 * UI development for both Android and IOS
 
+* <a href="https://docs.google.com/presentation/d/136Z91J2HZ1Br4n3LiUBiTq7Acwyej8MJG-ZQe6udTCQ/edit?usp=sharing" target = "_self">Deliverable 1</a>
+
+
 # Sprint 2
 
 * Extracting Images from Videos for our Project to train dataset.
 
 * Start Application Development(Initial Phase) for both iOS and Android.
 
-# Deliverables:
+*a href="https://docs.google.com/presentation/d/1i0_pw40ymARJLO3Aeycs4fbCyUSL45Kr9Lkr9VAFV0I/edit#slide=id.g4686764182_0_31" target = "_self">Deliverable 2</a>
+
+
+
+# Sprint 3
+
+* Developed  Backend for our Application using SQLite in Android Studio.
+
+* Storing Trained Data Sets in Backend for Image Recognition
+
+* Integrated Backend with our Application for both iOS and Android.
+ 
+* Adding Augmented Reality to our application
+
+* <a href="https://docs.google.com/presentation/d/1MLqcRWBOsye4XkH7DvXB5hqvoiqAyhZiO3DnV3XxeHE/edit?usp=sharing" target = "_self">Deliverable 3</a>
+
+
+
+
+# Deliverables from last semester:
 
 * <a href="https://docs.google.com/presentation/d/136Z91J2HZ1Br4n3LiUBiTq7Acwyej8MJG-ZQe6udTCQ/edit?usp=sharing" target = "_self">Deliverable 1</a>
 * <a href="https://docs.google.com/presentation/d/1i0_pw40ymARJLO3Aeycs4fbCyUSL45Kr9Lkr9VAFV0I/edit#slide=id.g4686764182_0_31" target = "_self">Deliverable 2</a>
 * <a href="https://docs.google.com/presentation/d/1MLqcRWBOsye4XkH7DvXB5hqvoiqAyhZiO3DnV3XxeHE/edit?usp=sharing" target = "_self">Deliverable 3</a>
+
+* <a href="https://docs.google.com/presentation/d/1MLqcRWBOsye4XkH7DvXB5hqvoiqAyhZiO3DnV3XxeHE/edit?usp=sharing" target = "_self">Deliverable 4</a>
+
 
 
 # Idea Proposal
