@@ -59,7 +59,7 @@ university
 # Deliverables:
 
 * <a href="https://github.com/CS691team3/CS691team3project/blob/master/Deliverable 2.pptx">Deliverable 1</a>
-* <a href="CS691team3project/delivarables/Team3_Rectified_Deliverable 2.pptx">Deliverable 2</a>
+* <a href="https://docs.google.com/presentation/d/1i0_pw40ymARJLO3Aeycs4fbCyUSL45Kr9Lkr9VAFV0I/edit#slide=id.g4686764182_0_31">Deliverable 2</a>
 * <a href="CS691team3project/delivarables/Final_Team3.pptx">Deliverable 3</a>
 
 
