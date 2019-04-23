@@ -15,10 +15,7 @@ Welcome to the CS692team3project wiki!
 
 <img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/shivam.jpeg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/shivam.jpeg">
 </p>
-<img src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/ashutosh.jpg" alt="alt text" width="250" height="250" data-canonical-src="https://github.com/CS691team3/CS691team3project/blob/master/pictures/ashutosh.jpg">
-<p>
 
-</p>
 
 ## Teams in Order
 
