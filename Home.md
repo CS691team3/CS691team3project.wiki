@@ -59,7 +59,7 @@ university
 
 * Start Application Development(Initial Phase) for both iOS and Android.
 
-*a href="https://docs.google.com/presentation/d/1i0_pw40ymARJLO3Aeycs4fbCyUSL45Kr9Lkr9VAFV0I/edit#slide=id.g4686764182_0_31" target = "_self">Deliverable 2</a>
+* a href="https://docs.google.com/presentation/d/1i0_pw40ymARJLO3Aeycs4fbCyUSL45Kr9Lkr9VAFV0I/edit#slide=id.g4686764182_0_31" target = "_self">Deliverable 2</a>
 
 
 
