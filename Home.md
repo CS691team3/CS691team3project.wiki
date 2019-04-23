@@ -80,11 +80,11 @@ university
 
 # Deliverables from last semester:
 
-* <a href="https://docs.google.com/presentation/d/136Z91J2HZ1Br4n3LiUBiTq7Acwyej8MJG-ZQe6udTCQ/edit?usp=sharing" target = "_self">Deliverable 1</a>
-* <a href="https://docs.google.com/presentation/d/1i0_pw40ymARJLO3Aeycs4fbCyUSL45Kr9Lkr9VAFV0I/edit#slide=id.g4686764182_0_31" target = "_self">Deliverable 2</a>
-* <a href="https://docs.google.com/presentation/d/1MLqcRWBOsye4XkH7DvXB5hqvoiqAyhZiO3DnV3XxeHE/edit?usp=sharing" target = "_self">Deliverable 3</a>
+* <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 1</a>
+* <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 2</a>
+* <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 3</a>
 
-* <a href="https://docs.google.com/presentation/d/1MLqcRWBOsye4XkH7DvXB5hqvoiqAyhZiO3DnV3XxeHE/edit?usp=sharing" target = "_self">Deliverable 4</a>
+* <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 4</a>
 
 
 
