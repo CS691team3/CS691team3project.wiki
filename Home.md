@@ -85,6 +85,14 @@ university
 
 * <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 4</a>
 
+# Front End Source Code For IOS app
+
+* <a href="* <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 4</a>" target = "_self">Source Code for IOS</a>
+
+#Back End for Both IOS and Android
+ * <a href="https://firebase.google.com" target = "_self">Firebase</a>
+
+
 
 
 # Idea Proposal
