@@ -105,7 +105,10 @@ university
 # Back End for Both IOS and Android
  * <a href="https://firebase.google.com" target = "_self"> Firebase</a>
 
+# User Manual
 
+<p> <a href = "https://drive.google.com/open?id=1nXp9LNuqNYRD_rmq9cR86AyAoYtsG_fG" target = "_self">
+User Manual</a></p>
 
 
 # Idea Proposal
