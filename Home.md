@@ -100,7 +100,7 @@ university
 
 # Front End Source Code For our App
 
-* <a href="https://github.com/CS691team3/CS691team3project" target = "_self"> Source Code for IOS </a>
+* <a href="https://github.com/CS691team3/CS691team3project" target = "_self"> Source Code </a>
 
 # Back End for Both IOS and Android
  * <a href="https://firebase.google.com" target = "_self"> Firebase</a>
