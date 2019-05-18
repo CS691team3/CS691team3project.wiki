@@ -85,7 +85,7 @@ university
  
 * Project deployment.
 
-* <a href="https://drive.google.com/open?id=1AZDxLMmKqTIssPISObQ1FaqpDeZTiGfi" target = "_self">Deliverable 3</a>
+* <a href="https://drive.google.com/open?id=1AZDxLMmKqTIssPISObQ1FaqpDeZTiGfi" target = "_self">Deliverable 4</a>
 
 
 
@@ -98,7 +98,7 @@ university
 
 * <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self">Deliverable 4</a>
 
-# Front End Source Code For IOS app
+# Front End Source Code For our App
 
 * <a href="https://github.com/CS691team3/CS691team3project" target = "_self"> Source Code for IOS </a>
 
