@@ -75,6 +75,19 @@ university
 * <a href="https://docs.google.com/presentation/d/1MLqcRWBOsye4XkH7DvXB5hqvoiqAyhZiO3DnV3XxeHE/edit?usp=sharing" target = "_self">Deliverable 3</a>
 
 
+# Sprint 4
+
+* Developed  Class Navigator App.
+
+* Completed Backend for our application
+
+* Minor Upgrades and Integration testing.
+ 
+* Project deployment.
+
+* <a href="https://drive.google.com/open?id=1AZDxLMmKqTIssPISObQ1FaqpDeZTiGfi" target = "_self">Deliverable 3</a>
+
+
 
 
 # Deliverables CS691:
@@ -87,7 +100,7 @@ university
 
 # Front End Source Code For IOS app
 
-* <a href="https://docs.google.com/presentation/d/1dIkzCux_BoveZPwqV3hBThRbsdKEE6I_7MRrZZGalao/edit" target = "_self"> Source Code for IOS </a>
+* <a href="https://github.com/CS691team3/CS691team3project" target = "_self"> Source Code for IOS </a>
 
 # Back End for Both IOS and Android
  * <a href="https://firebase.google.com" target = "_self"> Firebase</a>
